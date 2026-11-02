@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "obsidian-vault": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/ramialbanna-personal/Library/Mobile Documents/com~apple~CloudDocs/ObsidianVault"
+      ]
+    }
+  }
+}

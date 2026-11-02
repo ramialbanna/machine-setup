@@ -21,6 +21,7 @@ echo "Creating standard directories..."
 mkdir -p ~/Claude/setup
 mkdir -p ~/Claude/tools
 mkdir -p ~/Projects
+mkdir -p -m 700 ~/.secrets
 
 echo ""
 echo "Installing gstack..."
